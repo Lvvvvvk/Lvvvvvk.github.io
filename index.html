@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>李珂 · 机器人本体与整机系统负责人</title>
+    <meta name="description" content="李珂的个人主页 —— 理想汽车人形机器人 EE 负责人，专注双足、轮式、四足机器人整机研发与本体架构。" />
+    <meta name="author" content="李珂" />
+    <meta property="og:title" content="李珂 · 机器人本体与整机系统负责人" />
+    <meta property="og:description" content="理想汽车人形机器人 EE 负责人，专注双足、轮式、四足机器人整机研发与本体架构。" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:image" content="images/avatar.svg" />
+    <meta name="theme-color" content="#f8f9fa" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script>
+      /* 尽早应用主题，避免首屏闪烁 */
+      (function () {
+        try {
+          var pref = localStorage.getItem("theme") || "system";
+          var dark =
+            pref === "dark" ||
+            (pref === "system" &&
+              window.matchMedia &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.documentElement.classList.add("dark-mode");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+
+  <body>
+    <!-- ============ 左侧栏 ============ -->
+    <aside class="sidebar">
+      <div class="site-info">
+        <a href="#top" class="site-avatar" aria-label="返回顶部">
+          <img src="images/avatar.svg" alt="李珂的头像" width="168" height="168" />
+        </a>
+        <h1 class="site-name"><a href="#top">李珂</a></h1>
+        <p class="site-description">机器人本体与整机系统负责人</p>
+      </div>
+
+      <nav class="nav" aria-label="页面导航">
+        <a href="#top" data-nav="top" class="active">首页</a>
+        <a href="#about" data-nav="about">简介</a>
+        <a href="#experience" data-nav="experience">经历</a>
+        <a href="#projects" data-nav="projects">项目</a>
+        <a href="#honors" data-nav="honors">荣誉</a>
+      </nav>
+
+      <footer class="sidebar-footer">
+        <ul class="social-icons">
+          <li>
+            <a href="mailto:vleeke@mail.ustc.edu.cn" title="Email" aria-label="发送邮件">
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Lvvvvvk" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub 主页">
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+            </a>
+          </li>
+        </ul>
+        <p>© 2026 李珂</p>
+      </footer>
+    </aside>
+
+    <!-- ============ 右侧正文 ============ -->
+    <main class="wrapper-content">
+      <div class="container">
+        <div class="resume-content">
+          <span class="hero-eyebrow">Personal Homepage</span>
+          <h1 id="top">
+            李珂 (Li Ke)
+            <a class="subtitle" href="#about">机器人本体与整机系统负责人</a>
+          </h1>
+
+          <!-- 个人简介 -->
+          <section id="about" data-nav="about">
+            <h2>个人简介</h2>
+            <div class="intro">
+              <p>
+                理想汽车人形机器人 EE 负责人，机器人部门第 5 号员工，专注双足、轮式、四足机器人整机研发与本体架构设计。<br />
+                能够从产品需求出发，完成整机技术定义、本体构型、系统架构与关键器件选型，并推动结构、电气、控制、软件等跨专业协同落地，具备机器人从 0→1 设计开发与工程交付能力。<br />
+                此前在理想汽车算力平台负责整车区域控制器 BCM、自动驾驶控制器 ThorU 与自研推理计算卡的硬件开发及量产交付，最高单项目规模 50W+。<br />
+                中国科学技术大学控制科学与工程硕士，合肥工业大学本科。
+              </p>
+            </div>
+            <ul class="facts">
+              <li><span class="num">31 DoF</span><span class="label">双足人形整机自由度</span></li>
+              <li><span class="num">50W+</span><span class="label">单项目最高量产规模</span></li>
+              <li><span class="num">15+ 人</span><span class="label">从 0 组建本体研发团队</span></li>
+              <li><span class="num">约百台</span><span class="label">机器人累计交付规模</span></li>
+            </ul>
+          </section>
+
+          <!-- 联系信息 -->
+          <section id="contact">
+            <h2>联系信息</h2>
+            <ul class="plain">
+              <li><strong>邮箱</strong>: <a href="mailto:vleeke@mail.ustc.edu.cn">vleeke@mail.ustc.edu.cn</a></li>
+              <li><strong>GitHub</strong>: <a href="https://github.com/Lvvvvvk" target="_blank" rel="noopener">github.com/Lvvvvvk</a></li>
+              <li><strong>现居地</strong>: 北京 · 朝阳</li>
+              <li><strong>生日</strong>: 1997.07</li>
+            </ul>
+          </section>
+
+          <!-- 教育背景 -->
+          <section id="education">
+            <h2>教育背景</h2>
+            <ul class="plain">
+              <li><strong>硕士</strong> - 中国科学技术大学 · 控制科学与工程</li>
+              <li><strong>本科</strong> - 合肥工业大学 · 控制科学与工程</li>
+            </ul>
+          </section>
+
+          <!-- 能力特点 -->
+          <section id="skills">
+            <h2>能力特点</h2>
+            <ul class="plain">
+              <li>
+                <strong>机器人整机与本体架构</strong>: 具备双足、轮式、四足机器人整机研发经验，能够从产品需求出发完成机器人本体构型、系统架构及关键器件选型，并推动结构、电气、控制、软件等跨专业协同。
+              </li>
+              <li>
+                <strong>本体产品定义与工程实现</strong>: 覆盖结构、关节、电子电气、动力系统、计算平台、通信、传感器、线束及底层软件，具备机器人从 0→1 设计开发及工程落地能力。
+              </li>
+              <li>
+                <strong>软硬件协同</strong>: 具备 MCU、ARM Linux、BSP、EtherCAT、GMSL、PDU 电源管理、运动控制等底层开发经验，能够处理本体硬件与软件之间的系统级问题。
+              </li>
+              <li>
+                <strong>项目管理</strong>: 具备 15+ 人跨专业团队建设和管理经验，覆盖结构、线束、电子、BSP、软件、测试及 FAE。
+              </li>
+              <li>
+                <strong>规模化工程经验</strong>: 具备车规控制器及机器人产品量产 / 批量交付经验，最高单项目规模 50W+，机器人项目累计交付约百台。
+              </li>
+            </ul>
+            <div class="tags" aria-label="技术关键词">
+              <span>整机架构</span>
+              <span>电子电气架构</span>
+              <span>系统集成</span>
+              <span>关节模组</span>
+              <span>线束</span>
+              <span>MCU</span>
+              <span>ARM Linux / BSP</span>
+              <span>EtherCAT</span>
+              <span>CAN FD</span>
+              <span>GMSL</span>
+              <span>PDU 电源管理</span>
+              <span>运动控制</span>
+              <span>Sim2Real</span>
+            </div>
+          </section>
+
+          <!-- 工作经历 -->
+          <section id="experience" data-nav="experience">
+            <h2>工作经历</h2>
+            <div class="entry">
+              <div class="entry-title">
+                <strong>EE 负责人</strong>
+                <span class="entry-meta">— 理想汽车 · 人形机器人（2025.06～至今）</span>
+              </div>
+              <ul class="entry-body">
+                <li>作为机器人部门第 5 号员工，完成轮式双臂机器人、直线关节构型双足机器人、行星关节构型双足机器人整机开发。</li>
+                <li>深度参与并主导结构、线束、电子电气、驱动软件、运动控制等多个模块落地。</li>
+              </ul>
+            </div>
+            <div class="entry">
+              <div class="entry-title">
+                <strong>高级硬件工程师</strong>
+                <span class="entry-meta">— 理想汽车 · 算力平台（2022.06～2025.06）</span>
+              </div>
+              <ul class="entry-body">
+                <li>完成整车区域控制器 BCM、自动驾驶控制器 ThorU、自研芯片马赫 M100 推理服务器开发与交付。</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 项目经历 -->
+          <section id="projects" data-nav="projects">
+            <h2>项目经历</h2>
+
+            <div class="entry">
+              <div class="entry-title">
+                <strong>双足人形、轮式人形机器人整机设计开发</strong>
+                <span class="entry-meta">— 2025.06～至今 · 累计交付约百台</span>
+              </div>
+              <ul class="entry-body">
+                <li><strong>整机本体技术定义与系统架构</strong>: 承接产品需求与应用场景，主导本体需求分解、整机技术方案设计及关键技术路线选型，围绕重量、功耗、续航、运动性能、计算、通信、可靠性及可制造性等约束，完成结构、关节、电气、动力、控制和软件系统的协同设计。</li>
+                <li><strong>整机交付</strong>: 主导直线 + 谐波关节方案轮式人形机器人、行星关节双足机器人从 0→1 的整机开发，覆盖结构构型、关节方案、电子电气架构、线束、计算与通信、底层软件及运动控制等关键环节，机器人累计交付规模约百台，并支撑数据采集、模型及运动控制使用。</li>
+                <li><strong>系统工程</strong>: 主导机器人电源、控制器、通信、传感器、执行器及软件接口等系统集成，解决整机开发中的跨域技术问题并推动产品迭代。</li>
+                <li><strong>团队建设</strong>: 从 0 组建 15+ 人机器人本体研发团队，覆盖结构、线束、电子、BSP、软件、测试、FAE，建立从方案设计、开发验证到整机交付的研发流程。</li>
+                <li><strong>项目成果</strong>: 实现双足人形 31 自由度 / 175 cm / 60 kg / 续航 3~4 h / 负载 2~10 kg 目标。</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-title">
+                <strong>四足机器人整机设计与开发</strong>
+                <span class="entry-meta">— 2025.01～2025.06 · 预研项目，工程样机</span>
+              </div>
+              <ul class="entry-body">
+                <li>负责四足机器狗本体设计、系统架构与样件研发，团队为横向虚拟组，包含结构、电子、软件。</li>
+                <li>主导基于 CyberGear 关节模组的四足机器人本体设计，采用大腿直驱 + 小腿连杆驱动的传动方案，地平线 J6M 主控配合 EtherCAT 转 CAN FD 方案，实现 1 kHz 控制频率。</li>
+                <li>采用开源强化学习模型，针对整机构型完成 Sim2Real 适配，最终实现可控行走。</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-title">
+                <strong>自研双 MH100 推理计算卡</strong>
+                <span class="entry-meta">— 2024.09～2025.01 · 量产规模 1K+</span>
+              </div>
+              <ul class="entry-body">
+                <li>完成基于双马赫芯片的云端推理计算卡设计：单服务器 16 张计算卡，每张计算卡使用 2×10G 以太网作为数据通道，经交换机汇聚后，通过盛科 CTC7132 Switch 的 2×100 Gbps 通道对外通信。</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-title">
+                <strong>自研 ThorU 控制器</strong>
+                <span class="entry-meta">— 2024.02～2024.09 · 量产规模 20W+</span>
+              </div>
+              <ul class="entry-body">
+                <li>完成基于 NVIDIA ThorU + TC397 的 AD4.0 自动驾驶控制器开发与交付。</li>
+                <li>主要方案：存储采用 LPDDR5X + 512G UFS 3.1，核电采用 MPQ2967 + DrMOS 86960 + SEQ 79700，板内交换机采用 88Q5152 以及多路 CAN FD 等。</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-title">
+                <strong>T1 转 TX 千兆交换机</strong>
+                <span class="entry-meta">— 2023.04～2024.01 · 量产规模 1K+</span>
+              </div>
+              <ul class="entry-body">
+                <li>完成 Marvell 88Q5152 + 88Q2221 + 88Q1512 的 8 端口交换机开发交付，包含 4×1000BASE-T1、2×100BASE-T1、1000BASE-T、100BASE-TX。</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-title">
+                <strong>自研 BCM 控制器</strong>
+                <span class="entry-meta">— 2022.06～2023.04 · 量产规模 50W+</span>
+              </div>
+              <ul class="entry-body">
+                <li>完成英飞凌 TC389、PMIC TLF35584 区域控制器开发交付，包含 105 路输入（数字、模拟、PWM）、33 路高边驱动输出、15 路低边驱动、49 路半桥输出驱动电机、7 路 PEPS 射频天线输出、4×CAN FD、4×LIN，完成整车座椅电机、车窗、车灯等低压电器控制。</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 个人荣誉 -->
+          <section id="honors" data-nav="honors">
+            <h2>个人荣誉</h2>
+            <ul class="honor-list">
+              <li><span class="year">2023</span><span>理想汽车优秀员工</span></li>
+              <li><span class="year">2020</span><span>中国科学技术大学一等奖学金</span></li>
+              <li><span class="year">2019</span><span>安徽省优秀毕业生</span></li>
+              <li><span class="year">2018</span><span>交通部三等奖学金</span></li>
+            </ul>
+          </section>
+
+          <!-- GitHub -->
+          <section id="github">
+            <h2>GitHub</h2>
+            <p>
+              在 GitHub 上关注并收藏机器人、大模型微调与机器学习方向的开源项目与学习笔记，持续记录工程实践中的代码与思考。
+            </p>
+            <a class="github-card" href="https://github.com/Lvvvvvk" target="_blank" rel="noopener">
+              <span class="gc-text">
+                <span class="gc-name">Lvvvvvk</span>
+                <span class="gc-desc">github.com/Lvvvvvk · 机器人 / 大模型微调 / 机器学习</span>
+              </span>
+              <span class="gc-arrow">访问主页 →</span>
+            </a>
+          </section>
+
+          <p class="footer-note">最后更新于 2026.12 · 感谢访问</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- 主题切换 -->
+    <div class="theme-toggle" id="themeToggle" role="button" tabindex="0" aria-label="切换主题" aria-haspopup="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12,18c-3.3,0-6-2.7-6-6s2.7-6,6-6s6,2.7,6,6S15.3,18,12,18zM12,8c-2.2,0-4,1.8-4,4s1.8,4,4,4s4-1.8,4-4S14.2,8,12,8z M12,2 c-5.5,0-10,4.5-10,10s4.5,10,10,10s10-4.5,10-10S17.5,2,12,2z"/>
+      </svg>
+    </div>
+    <div class="theme-menu" id="themeMenu" role="menu">
+      <div class="theme-option" data-theme="system" role="menuitem">跟随系统主题</div>
+      <div class="theme-option" data-theme="light" role="menuitem">浅色模式</div>
+      <div class="theme-option" data-theme="dark" role="menuitem">深色模式</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="李珂的头像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3035"/>
+      <stop offset="1" stop-color="#1a1d21"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g fill="none" stroke="#495057" stroke-width="1">
+    <circle cx="200" cy="200" r="152"/>
+    <circle cx="200" cy="200" r="128" stroke-opacity="0.55"/>
+  </g>
+  <g stroke="#6c757d" stroke-width="1" stroke-opacity="0.6">
+    <line x1="48" y1="200" x2="72" y2="200"/>
+    <line x1="328" y1="200" x2="352" y2="200"/>
+    <line x1="200" y1="34" x2="200" y2="56"/>
+    <line x1="200" y1="344" x2="200" y2="366"/>
+  </g>
+  <text x="200" y="222" text-anchor="middle" fill="#f8f9fa"
+        font-family="'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif"
+        font-weight="700" font-size="118" letter-spacing="6">李珂</text>
+  <line x1="150" y1="256" x2="250" y2="256" stroke="#868e96" stroke-width="1"/>
+  <text x="203" y="288" text-anchor="middle" fill="#adb5bd"
+        font-family="Georgia,'Times New Roman',serif" font-size="17" letter-spacing="7">LI KE</text>
+</svg>
