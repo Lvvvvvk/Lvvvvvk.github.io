@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>文章 · 李珂</title>
+    <meta name="description" content="李珂的技术文章 —— 机器人整机架构、电子电气与工程实践笔记。" />
+    <meta name="author" content="李珂" />
+    <meta name="theme-color" content="#f8f9fa" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem("theme") || "system";
+          var dark =
+            pref === "dark" ||
+            (pref === "system" &&
+              window.matchMedia &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.documentElement.classList.add("dark-mode");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <div class="site-info">
+        <a href="index.html" class="site-avatar" aria-label="返回首页">
+          <img src="images/avatar.svg" alt="李珂的头像" width="168" height="168" />
+        </a>
+        <h1 class="site-name"><a href="index.html">李珂</a></h1>
+        <p class="site-description">机器人本体与整机系统负责人</p>
+      </div>
+
+      <nav class="nav" aria-label="页面导航">
+        <a href="index.html">首页</a>
+        <a href="index.html#about">简介</a>
+        <a href="index.html#experience">经历</a>
+        <a href="index.html#projects">项目</a>
+        <a href="index.html#honors">荣誉</a>
+        <a href="blog.html" class="active">文章</a>
+      </nav>
+
+      <footer class="sidebar-footer">
+        <ul class="social-icons">
+          <li>
+            <a href="mailto:vleeke@mail.ustc.edu.cn" title="Email" aria-label="发送邮件">
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Lvvvvvk" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub 主页">
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+            </a>
+          </li>
+        </ul>
+        <p>© 2026 李珂</p>
+      </footer>
+    </aside>
+
+    <main class="wrapper-content">
+      <div class="container">
+        <div class="resume-content">
+          <h1>文章 <span class="subtitle">技术笔记与工程思考</span></h1>
+
+          <div class="blog-toolbar">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+              <input id="postSearch" type="search" placeholder="搜索文章标题、摘要或标签…" aria-label="搜索文章" autocomplete="off" />
+            </div>
+            <div class="tag-filter" id="tagFilter" role="group" aria-label="按标签筛选">
+              <button type="button" class="active" data-tag="all">全部</button>
+              <button type="button" data-tag="人形机器人">人形机器人</button>
+              <button type="button" data-tag="四足机器人">四足机器人</button>
+              <button type="button" data-tag="电子电气">电子电气</button>
+              <button type="button" data-tag="整机架构">整机架构</button>
+              <button type="button" data-tag="量产">量产</button>
+            </div>
+          </div>
+
+          <div class="post-list" id="postList">
+            <article class="post-item" data-tags="人形机器人 整机架构">
+              <div class="post-meta">
+                <time datetime="2026-12-10">2026-12-10</time><span>·</span><span>约 6 分钟阅读</span>
+              </div>
+              <h2><a href="post-humanoid-ee.html">人形机器人整机 EE 架构：从需求分解到系统集成</a></h2>
+              <p class="post-excerpt">
+                双足人形 31 自由度、175 cm / 60 kg、续航 3~4 小时、负载 2~10 kg——这些整机指标如何拆解到结构、关节、电气、动力、控制与软件？梳理轮式与双足人形整机从技术定义到系统集成的思考顺序。
+              </p>
+              <div class="post-tags">
+                <span class="post-tag">人形机器人</span>
+                <span class="post-tag">整机架构</span>
+              </div>
+              <a class="read-more" href="post-humanoid-ee.html">阅读全文 →</a>
+            </article>
+
+            <article class="post-item" data-tags="四足机器人 整机架构">
+              <div class="post-meta">
+                <time datetime="2026-11-18">2026-11-18</time><span>·</span><span>约 5 分钟阅读</span>
+              </div>
+              <h2><a href="post-quadruped-control.html">四足机器人 1 kHz 控制链路：EtherCAT 转 CAN FD 的工程实践</a></h2>
+              <p class="post-excerpt">
+                基于 CyberGear 关节模组的四足预研：大腿直驱 + 小腿连杆的传动方案，地平线 J6M 主控配合 EtherCAT 转 CAN FD 实现 1 kHz 控制频率，并用开源强化学习模型完成 Sim2Real 适配。
+              </p>
+              <div class="post-tags">
+                <span class="post-tag">四足机器人</span>
+                <span class="post-tag">整机架构</span>
+              </div>
+              <a class="read-more" href="post-quadruped-control.html">阅读全文 →</a>
+            </article>
+
+            <article class="post-item" data-tags="电子电气 量产">
+              <div class="post-meta">
+                <time datetime="2026-10-22">2026-10-22</time><span>·</span><span>约 6 分钟阅读</span>
+              </div>
+              <h2><a href="post-bcm-to-humanoid.html">从 BCM 到人形机器人：车规量产经验如何迁移到本体电子电气</a></h2>
+              <p class="post-excerpt">
+                从量产 50W+ 的整车区域控制器 BCM、ThorU 自动驾驶控制器，到人形机器人 EE 负责人：接口先行、可靠性与可制造性、量产交付节奏，是两段经历之间可以复用的方法论。
+              </p>
+              <div class="post-tags">
+                <span class="post-tag">电子电气</span>
+                <span class="post-tag">量产</span>
+              </div>
+              <a class="read-more" href="post-bcm-to-humanoid.html">阅读全文 →</a>
+            </article>
+          </div>
+
+          <p class="empty-state" id="emptyState" style="display: none">没有找到匹配的文章，换个关键词或标签试试。</p>
+
+          <p class="footer-note">共 3 篇文章 · 持续更新中</p>
+        </div>
+      </div>
+    </main>
+
+    <div class="theme-toggle" id="themeToggle" role="button" tabindex="0" aria-label="切换主题" aria-haspopup="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12,18c-3.3,0-6-2.7-6-6s2.7-6,6-6s6,2.7,6,6S15.3,18,12,18zM12,8c-2.2,0-4,1.8-4,4s1.8,4,4,4s4-1.8,4-4S14.2,8,12,8z M12,2 c-5.5,0-10,4.5-10,10s4.5,10,10,10s10-4.5,10-10S17.5,2,12,2z"/>
+      </svg>
+    </div>
+    <div class="theme-menu" id="themeMenu" role="menu">
+      <div class="theme-option" data-theme="system" role="menuitem">跟随系统主题</div>
+      <div class="theme-option" data-theme="light" role="menuitem">浅色模式</div>
+      <div class="theme-option" data-theme="dark" role="menuitem">深色模式</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

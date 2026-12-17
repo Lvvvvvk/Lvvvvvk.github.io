@@ -145,9 +145,52 @@
     update();
   }
 
+  /* ---------------- 博客列表：标签筛选 + 关键词搜索 ---------------- */
+  function initBlogFilter() {
+    var list = document.getElementById("postList");
+    if (!list) return;
+
+    var items = Array.prototype.slice.call(list.querySelectorAll(".post-item"));
+    var buttons = Array.prototype.slice.call(document.querySelectorAll("#tagFilter button"));
+    var search = document.getElementById("postSearch");
+    var empty = document.getElementById("emptyState");
+    var activeTag = "all";
+
+    function apply() {
+      var q = search ? search.value.trim().toLowerCase() : "";
+      var visible = 0;
+
+      items.forEach(function (item) {
+        var tagStr = item.getAttribute("data-tags") || "";
+        var tags = tagStr.split(/\s+/);
+        var matchTag = activeTag === "all" || tags.indexOf(activeTag) !== -1;
+        var text = (item.textContent || "").toLowerCase();
+        var matchQuery = !q || text.indexOf(q) !== -1;
+        var show = matchTag && matchQuery;
+        item.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+
+      if (empty) empty.style.display = visible ? "none" : "block";
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeTag = btn.getAttribute("data-tag") || "all";
+        buttons.forEach(function (b) {
+          b.classList.toggle("active", b === btn);
+        });
+        apply();
+      });
+    });
+
+    if (search) search.addEventListener("input", apply);
+  }
+
   /* ---------------- 启动 ---------------- */
   document.addEventListener("DOMContentLoaded", function () {
     ThemeManager.init();
     initNavHighlight();
+    initBlogFilter();
   });
 })();
