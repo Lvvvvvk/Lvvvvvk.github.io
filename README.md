@@ -1,6 +1,6 @@
 # 李珂 · 个人主页
 
-极简风格的个人主页（单页简历式），版式参考 [ethan-yi-outlook.github.io](https://ethan-yi-outlook.github.io/)。
+极简风格的个人主页（单页简历式）
 
 - 纯静态站点：`index.html` + `style.css` + `script.js`，无任何构建依赖
 - 左侧固定栏（头像 / 名称 / 导航 / 邮箱与 GitHub 图标）
